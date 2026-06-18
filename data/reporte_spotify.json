@@ -1,0 +1,51 @@
+{
+  "fecha_generacion": "2026-06-18 15:26:24",
+  "pipeline": "02_spotify_pipeline",
+  "limpieza": {
+    "filas_original": 114000,
+    "filas_final": 97980,
+    "eliminadas": 16020
+  },
+  "analisis": {
+    "total_canciones": 97980,
+    "total_artistas": 29826,
+    "total_generos": 114,
+    "popularidad_media": 38.7,
+    "top_artistas": {
+      "Sam Smith;Kim Petras": 100.0,
+      "Bizarrap;Quevedo": 99.0,
+      "Manuel Turizo": 98.0,
+      "Bad Bunny;Chencho Corleone": 97.0,
+      "Bad Bunny;Bomba Estéreo": 94.5,
+      "Joji": 94.0,
+      "Beyoncé": 93.0,
+      "Rema;Selena Gomez": 92.0,
+      "Harry Styles": 92.0,
+      "Rauw Alejandro;Lyanno;Brray": 91.0
+    },
+    "top_generos": {
+      "pop-film": 59.4,
+      "k-pop": 59.2,
+      "pop": 58.2,
+      "electro": 57.9,
+      "house": 57.2,
+      "chill": 55.9,
+      "metal": 55.0,
+      "edm": 54.9,
+      "indie-pop": 54.9,
+      "indie": 54.5
+    },
+    "correlaciones": {
+      "instrumentalness": 0.1816,
+      "speechiness": 0.0903,
+      "loudness": 0.0715,
+      "danceability": 0.0613,
+      "liveness": 0.052,
+      "energy": 0.0334,
+      "tempo": 0.0181,
+      "valence": 0.0132,
+      "acousticness": 0.0091
+    },
+    "feature_mas_relevante": "instrumentalness"
+  }
+}
