@@ -1,0 +1,15 @@
+name: 'spotify_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'spotify_dbt'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  spotify_dbt:
+    staging:
+      materialized: view
+    marts:
+      materialized: table

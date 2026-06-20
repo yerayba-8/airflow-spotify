@@ -1,0 +1,807 @@
+==================== 2026-06-20T15:27:36.442373Z | 696a4950-f567-4777-a7ea-5b23237c6777 ====================
+15:27:36.444256 [info ]: Starting dbt LSP server
+15:27:36.444891 [info ]: Connecting to LSP client on port 8000
+15:27:36.445328 [info ]: Successfully connected to LSP client
+15:27:36.445335 [info ]: Creating LSP service...
+15:27:36.482223 [info ]: Creating LSP server...
+15:27:36.482233 [info ]: Starting LSP server...
+15:27:36.512959 [info ]: Started loading project
+15:27:36.658252 [info ]: Started parsing
+15:27:36.676024 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:27:36.677122 [info ]: Finished loading project [  0.16s]
+15:27:36.677258 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:27:36.703590 [info ]: Finished parsing [  0.05s]
+15:27:36.704204 [info ]: Cached model count updated: 1 models (estimate)
+15:27:36.704212 [info ]: Cached model count updated: 1 models (accurate)
+15:27:36.705500 [info ]: Started scheduling
+15:27:36.706766 [info ]: Finished scheduling [  0.00s]
+15:27:36.776358 [info ]: Started building task graph
+15:27:36.777641 [info ]: Finished building task graph [  0.00s]
+15:27:36.784246 [info ]: Cached model count updated: 1 models (accurate)
+15:27:39.597860 [info ]: Started loading project
+15:27:39.608437 [info ]: Started parsing
+15:27:39.619442 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:27:39.619519 [info ]: Finished loading project [  0.02s]
+15:27:39.619530 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:27:39.622213 [error]: dbt1005: Source 'raw.tracks' not found in project. Searched for 'tracks'
+  --> models/staging/stg_tracks.sql:20:6
+15:27:39.622836 [info ]: Cached model count updated: 1 models (estimate)
+15:27:39.622841 [info ]: Cached model count updated: 1 models (accurate)
+15:27:39.623048 [info ]: Started scheduling
+15:27:39.623271 [info ]: Finished scheduling [  0.00s]
+15:27:39.670132 [info ]: Started building task graph
+15:27:39.671139 [info ]: Finished building task graph [  0.00s]
+15:27:39.673036 [info ]: Started rendering (1 nodes)
+15:27:39.673862 [info ]: Started model spotify.stg_tracks
+15:27:39.674223 [debug]: Started rendering model spotify.stg_tracks
+15:27:39.674407 [info ]: Finished parsing [  0.07s]
+15:27:39.677866 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [error]
+15:27:39.677877 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+15:27:39.677921 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: raw, table name: tracks
+(in models/staging/stg_tracks.sql:20:6)
+  --> models/staging/stg_tracks.sql:20:6
+15:27:39.677935 [info ]: Started analyzing (1 nodes)
+15:27:39.677941 [debug]: Started analyzing model spotify.stg_tracks
+15:27:39.678425 [info ]:     Failed [  0.00s] model spotify.stg_tracks (view)
+15:27:39.678433 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [skipped]
+15:27:39.678435 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+15:27:39.678555 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.stg_tracks"}
+15:27:39.679809 [info ]: Cached model count updated: 1 models (accurate)
+15:27:40.074534 [info ]: Started loading project
+15:27:40.076922 [info ]: Started parsing
+15:27:40.084640 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:27:40.084709 [info ]: Finished loading project [  0.01s]
+15:27:40.084716 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:27:40.086199 [error]: dbt1005: Source 'raw.tracks' not found in project. Searched for 'tracks'
+  --> models/staging/stg_tracks.sql:20:6
+15:27:40.086632 [info ]: Cached model count updated: 1 models (estimate)
+15:27:40.086636 [info ]: Cached model count updated: 1 models (accurate)
+15:27:40.086647 [info ]: Started scheduling
+15:27:40.086674 [info ]: Finished scheduling [  0.00s]
+15:27:40.130024 [info ]: Started building task graph
+15:27:40.130056 [info ]: Finished building task graph [  0.00s]
+15:27:40.130105 [info ]: Started rendering (1 nodes)
+15:27:40.130112 [info ]: Started model spotify.stg_tracks
+15:27:40.130117 [debug]: Started rendering model spotify.stg_tracks
+15:27:40.130146 [info ]: Finished parsing [  0.05s]
+15:27:40.130324 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [error]
+15:27:40.130331 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+15:27:40.130343 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: raw, table name: tracks
+(in models/staging/stg_tracks.sql:20:6)
+  --> models/staging/stg_tracks.sql:20:6
+15:27:40.130358 [info ]: Started analyzing (1 nodes)
+15:27:40.130362 [debug]: Started analyzing model spotify.stg_tracks
+15:27:40.130368 [info ]:     Failed [-------] model spotify.stg_tracks (view)
+15:27:40.130375 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [skipped]
+15:27:40.130378 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+15:27:40.130400 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.stg_tracks"}
+15:27:40.131275 [info ]: Cached model count updated: 1 models (accurate)
+15:28:32.367555 [info ]: Started loading project
+15:28:32.370020 [info ]: Started loading project
+15:28:32.370166 [info ]: Finished loading project [  0.00s]
+15:28:32.480832 [info ]: Started parsing
+15:28:32.488540 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:28:32.488594 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:28:32.488594 [info ]: Finished loading project [  0.12s]
+15:28:32.492398 [error]: dbt1005: Source 'raw.tracks' not found in project. Searched for 'tracks'
+  --> models/staging/stg_tracks.sql:20:6
+15:28:32.492534 [info ]: Cached model count updated: 1 models (estimate)
+15:28:32.492539 [info ]: Cached model count updated: 1 models (accurate)
+15:28:32.492549 [info ]: Started scheduling
+15:28:32.492569 [info ]: Finished scheduling [  0.00s]
+15:28:32.527075 [info ]: Started building task graph
+15:28:32.527104 [info ]: Finished building task graph [  0.00s]
+15:28:32.527150 [info ]: Started rendering (1 nodes)
+15:28:32.527157 [info ]: Started model spotify.stg_tracks
+15:28:32.527162 [debug]: Started rendering model spotify.stg_tracks
+15:28:32.527192 [info ]: Finished parsing [  0.05s]
+15:28:32.527362 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [error]
+15:28:32.527368 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+15:28:32.527380 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: raw, table name: tracks
+(in models/staging/stg_tracks.sql:20:6)
+  --> models/staging/stg_tracks.sql:20:6
+15:28:32.527393 [info ]: Started analyzing (1 nodes)
+15:28:32.527396 [debug]: Started analyzing model spotify.stg_tracks
+15:28:32.527404 [info ]:     Failed [-------] model spotify.stg_tracks (view)
+15:28:32.527411 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [skipped]
+15:28:32.527414 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+15:28:32.528226 [info ]: Cached model count updated: 1 models (accurate)
+15:28:38.809679 [info ]: Started loading project
+15:28:38.813696 [info ]: Started parsing
+15:28:38.822950 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:28:38.823027 [info ]: Finished loading project [  0.01s]
+15:28:38.823035 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:28:38.829858 [info ]: Finished parsing [  0.02s]
+15:28:38.830312 [info ]: Cached model count updated: 1 models (estimate)
+15:28:38.830318 [info ]: Cached model count updated: 1 models (accurate)
+15:28:38.830516 [info ]: Started scheduling
+15:28:38.830975 [info ]: Finished scheduling [  0.00s]
+15:28:38.831700 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:28:38.875944 [info ]: Started building task graph
+15:28:38.876249 [info ]: Finished building task graph [  0.00s]
+15:28:38.876293 [info ]: Started rendering (1 nodes)
+15:28:38.876300 [info ]: Started model spotify.stg_tracks
+15:28:38.876305 [debug]: Started rendering model spotify.stg_tracks
+15:28:38.879321 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:28:38.879332 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:28:38.879343 [info ]: Started analyzing (1 nodes)
+15:28:38.879577 [debug]: Started analyzing model spotify.stg_tracks
+15:28:38.880533 [info ]:  Succeeded [  0.00s] model spotify.stg_tracks (view)
+15:28:38.880541 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:28:38.880543 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:28:38.880570 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.stg_tracks"}
+15:28:38.881403 [info ]: Cached model count updated: 1 models (accurate)
+15:28:39.865942 [info ]: Started loading project
+15:28:39.871214 [info ]: Started parsing
+15:28:39.882625 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:28:39.882743 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:28:39.882750 [info ]: Finished loading project [  0.02s]
+15:28:39.885518 [info ]: Finished parsing [  0.01s]
+15:28:39.886298 [info ]: Cached model count updated: 1 models (estimate)
+15:28:39.886310 [info ]: Cached model count updated: 1 models (accurate)
+15:28:39.886335 [info ]: Started scheduling
+15:28:39.886393 [info ]: Finished scheduling [  0.00s]
+15:28:39.887012 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:28:39.933289 [info ]: Started building task graph
+15:28:39.933321 [info ]: Finished building task graph [  0.00s]
+15:28:39.933365 [info ]: Started rendering (1 nodes)
+15:28:39.933372 [info ]: Started model spotify.stg_tracks
+15:28:39.933378 [debug]: Started rendering model spotify.stg_tracks
+15:28:39.934259 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:28:39.934267 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:28:39.934274 [info ]: Started analyzing (1 nodes)
+15:28:39.934277 [debug]: Started analyzing model spotify.stg_tracks
+15:28:39.934295 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+15:28:39.934302 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:28:39.934304 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:28:39.934331 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.stg_tracks"}
+15:28:39.935295 [info ]: Cached model count updated: 1 models (accurate)
+15:29:00.142857 [info ]: Started loading project
+15:29:00.144133 [info ]: Started loading project
+15:29:00.144253 [info ]: Finished loading project [  0.00s]
+15:29:00.254247 [info ]: Started parsing
+15:29:00.262410 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:29:00.262466 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:29:00.262467 [info ]: Finished loading project [  0.12s]
+15:29:00.263752 [info ]: Finished parsing [  0.01s]
+15:29:00.263813 [info ]: Cached model count updated: 0 models (estimate)
+15:29:00.263818 [info ]: Cached model count updated: 0 models (accurate)
+15:29:00.263826 [info ]: Started scheduling
+15:29:00.263839 [info ]: Finished scheduling [  0.00s]
+15:29:00.300229 [info ]: Started building task graph
+15:29:00.300250 [info ]: Finished building task graph [  0.00s]
+15:29:00.301260 [info ]: Cached model count updated: 0 models (accurate)
+15:29:17.493268 [info ]: Started loading project
+15:29:17.495673 [info ]: Started loading project
+15:29:17.495883 [info ]: Finished loading project [  0.00s]
+15:29:17.611579 [info ]: Started parsing
+15:29:17.619654 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:29:17.619708 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:29:17.619706 [info ]: Finished loading project [  0.12s]
+15:29:17.621446 [info ]: Finished parsing [  0.01s]
+15:29:17.621527 [info ]: Cached model count updated: 1 models (estimate)
+15:29:17.621530 [info ]: Cached model count updated: 1 models (accurate)
+15:29:17.621539 [info ]: Started scheduling
+15:29:17.621558 [info ]: Finished scheduling [  0.00s]
+15:29:17.621824 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:29:17.656301 [info ]: Started building task graph
+15:29:17.656337 [info ]: Finished building task graph [  0.00s]
+15:29:17.656390 [info ]: Started rendering (1 nodes)
+15:29:17.656398 [info ]: Started model spotify.stg_tracks
+15:29:17.656404 [debug]: Started rendering model spotify.stg_tracks
+15:29:17.657621 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:29:17.657629 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:29:17.657640 [info ]: Started analyzing (1 nodes)
+15:29:17.657643 [debug]: Started analyzing model spotify.stg_tracks
+15:29:17.657659 [info ]:  Succeeded [  0.00s] model spotify.stg_tracks (view)
+15:29:17.657667 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:29:17.657669 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:29:17.658469 [info ]: Cached model count updated: 1 models (accurate)
+15:29:27.596558 [info ]: Started loading project
+15:29:27.598583 [info ]: Finished loading project [  0.00s]
+15:29:27.598623 [info ]: Cached model count updated: 1 models (accurate)
+15:30:51.409474 [info ]: Started loading project
+15:30:51.410927 [info ]: Started loading project
+15:30:51.411032 [info ]: Finished loading project [  0.00s]
+15:30:51.522052 [info ]: Started parsing
+15:30:51.530671 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:30:51.530730 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:30:51.530731 [info ]: Finished loading project [  0.12s]
+15:30:51.533666 [info ]: Finished parsing [  0.01s]
+15:30:51.533773 [info ]: Cached model count updated: 2 models (estimate)
+15:30:51.533778 [info ]: Cached model count updated: 2 models (accurate)
+15:30:51.533790 [info ]: Started scheduling
+15:30:51.533811 [info ]: Finished scheduling [  0.00s]
+15:30:51.534143 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:30:51.573114 [info ]: Started building task graph
+15:30:51.573152 [info ]: Finished building task graph [  0.00s]
+15:30:51.573207 [info ]: Started rendering (1 nodes)
+15:30:51.573216 [info ]: Started model spotify.stg_tracks
+15:30:51.573221 [debug]: Started rendering model spotify.stg_tracks
+15:30:51.574374 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:30:51.574392 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:30:51.574420 [info ]: Started analyzing (1 nodes)
+15:30:51.574427 [debug]: Started analyzing model spotify.stg_tracks
+15:30:51.574466 [info ]:  Succeeded [  0.00s] model spotify.stg_tracks (view)
+15:30:51.574483 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:30:51.574487 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:30:51.576457 [info ]: Cached model count updated: 2 models (accurate)
+15:30:56.879211 [info ]: Started loading project
+15:30:56.881984 [info ]: Started parsing
+15:30:56.889757 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:30:56.889830 [info ]: Finished loading project [  0.01s]
+15:30:56.889842 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:30:56.892195 [info ]: Finished parsing [  0.01s]
+15:30:56.892691 [info ]: Cached model count updated: 2 models (estimate)
+15:30:56.892697 [info ]: Cached model count updated: 2 models (accurate)
+15:30:56.892709 [info ]: Started scheduling
+15:30:56.892743 [info ]: Finished scheduling [  0.00s]
+15:30:56.893124 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:30:56.939010 [info ]: Started building task graph
+15:30:56.939044 [info ]: Finished building task graph [  0.00s]
+15:30:56.939091 [info ]: Started rendering (1 nodes)
+15:30:56.939098 [info ]: Started model spotify.top_genres
+15:30:56.939103 [debug]: Started rendering model spotify.top_genres
+15:30:56.939811 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+15:30:56.939817 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:30:56.939824 [info ]: Started analyzing (1 nodes)
+15:30:56.939826 [debug]: Started analyzing model spotify.top_genres
+15:30:56.939842 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+15:30:56.939848 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+15:30:56.939850 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:30:56.939873 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_genres"}
+15:30:56.941162 [info ]: Cached model count updated: 2 models (accurate)
+15:31:17.591720 [info ]: Started loading project
+15:31:17.595475 [info ]: Started loading project
+15:31:17.595697 [info ]: Finished loading project [  0.00s]
+15:31:17.713677 [info ]: Started parsing
+15:31:17.721783 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:31:17.721847 [info ]: Finished loading project [  0.13s]
+15:31:17.721849 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:31:17.725041 [info ]: Finished parsing [  0.01s]
+15:31:17.725140 [info ]: Cached model count updated: 3 models (estimate)
+15:31:17.725144 [info ]: Cached model count updated: 3 models (accurate)
+15:31:17.725159 [info ]: Started scheduling
+15:31:17.725195 [info ]: Finished scheduling [  0.00s]
+15:31:17.725592 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:31:17.760038 [info ]: Started building task graph
+15:31:17.760093 [info ]: Finished building task graph [  0.00s]
+15:31:17.760169 [info ]: Started rendering (2 nodes)
+15:31:17.760181 [info ]: Started model spotify.stg_tracks
+15:31:17.760190 [debug]: Started rendering model spotify.stg_tracks
+15:31:17.760680 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:31:17.760694 [info ]: Started analyzing (2 nodes)
+15:31:17.760699 [debug]: Started analyzing model spotify.stg_tracks
+15:31:17.760721 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+15:31:17.760730 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:31:17.760735 [info ]: Started model spotify.top_genres
+15:31:17.760737 [debug]: Started rendering model spotify.top_genres
+15:31:17.761059 [debug]: Started analyzing model spotify.top_genres
+15:31:17.761062 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+15:31:17.761065 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+15:31:17.761070 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+15:31:17.761074 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+15:31:17.761076 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+15:31:17.761888 [info ]: Cached model count updated: 3 models (accurate)
+15:31:23.631752 [info ]: Started loading project
+15:31:23.635339 [info ]: Started parsing
+15:31:23.643648 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:31:23.643712 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:31:23.643711 [info ]: Finished loading project [  0.01s]
+15:31:23.644997 [info ]: Finished parsing [  0.01s]
+15:31:23.645397 [info ]: Cached model count updated: 3 models (estimate)
+15:31:23.645403 [info ]: Cached model count updated: 3 models (accurate)
+15:31:23.645415 [info ]: Started scheduling
+15:31:23.645448 [info ]: Finished scheduling [  0.00s]
+15:31:23.645963 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:31:23.683292 [info ]: Started building task graph
+15:31:23.683335 [info ]: Finished building task graph [  0.00s]
+15:31:23.683393 [info ]: Started rendering (1 nodes)
+15:31:23.683402 [info ]: Started model spotify.top_artitst
+15:31:23.683407 [debug]: Started rendering model spotify.top_artitst
+15:31:23.684216 [debug]: Finished rendering [  0.00s] model spotify.top_artitst [success]
+15:31:23.684223 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:31:23.684240 [info ]: Started analyzing (1 nodes)
+15:31:23.684245 [debug]: Started analyzing model spotify.top_artitst
+15:31:23.684261 [info ]:  Succeeded [-------] model spotify.top_artitst (view)
+15:31:23.684268 [debug]: Finished analyzing [  0.00s] model spotify.top_artitst [success]
+15:31:23.684270 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:31:23.684297 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_artitst"}
+15:31:23.685237 [info ]: Cached model count updated: 3 models (accurate)
+15:31:34.855312 [info ]: Started loading project
+15:31:34.857327 [info ]: Started loading project
+15:31:34.857495 [info ]: Finished loading project [  0.00s]
+15:31:34.971637 [info ]: Started parsing
+15:31:34.979836 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:31:34.979894 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:31:34.979893 [info ]: Finished loading project [  0.12s]
+15:31:34.983400 [info ]: Finished parsing [  0.01s]
+15:31:34.983493 [info ]: Cached model count updated: 4 models (estimate)
+15:31:34.983497 [info ]: Cached model count updated: 4 models (accurate)
+15:31:34.983509 [info ]: Started scheduling
+15:31:34.983532 [info ]: Finished scheduling [  0.00s]
+15:31:34.983850 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:31:35.033093 [info ]: Started building task graph
+15:31:35.033227 [info ]: Finished building task graph [  0.00s]
+15:31:35.034589 [info ]: Started rendering (3 nodes)
+15:31:35.034626 [info ]: Started model spotify.stg_tracks
+15:31:35.034642 [debug]: Started rendering model spotify.stg_tracks
+15:31:35.036261 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:31:35.036292 [info ]: Started analyzing (3 nodes)
+15:31:35.036306 [debug]: Started analyzing model spotify.stg_tracks
+15:31:35.036349 [info ]:  Succeeded [  0.00s] model spotify.stg_tracks (view)
+15:31:35.036362 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:31:35.036373 [info ]: Started model spotify.top_genres
+15:31:35.036379 [debug]: Started rendering model spotify.top_genres
+15:31:35.036397 [info ]: Started model spotify.top_artitst
+15:31:35.036405 [debug]: Started rendering model spotify.top_artitst
+15:31:35.037050 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+15:31:35.037077 [debug]: Started analyzing model spotify.top_genres
+15:31:35.037093 [debug]: Finished rendering [  0.00s] model spotify.top_artitst [success]
+15:31:35.037098 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+15:31:35.037106 [debug]: Started analyzing model spotify.top_artitst
+15:31:35.037137 [info ]:  Succeeded [-------] model spotify.top_artitst (view)
+15:31:35.037148 [debug]: Finished analyzing [  0.00s] model spotify.top_artitst [success]
+15:31:35.037387 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+15:31:35.037400 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+15:31:35.037404 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+15:31:35.038458 [info ]: Cached model count updated: 4 models (accurate)
+15:31:41.148240 [info ]: Started loading project
+15:31:41.152789 [info ]: Started parsing
+15:31:41.166340 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:31:41.166516 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:31:41.166530 [info ]: Finished loading project [  0.02s]
+15:31:41.170378 [info ]: Finished parsing [  0.02s]
+15:31:41.171285 [info ]: Cached model count updated: 4 models (estimate)
+15:31:41.171296 [info ]: Cached model count updated: 4 models (accurate)
+15:31:41.171315 [info ]: Started scheduling
+15:31:41.171366 [info ]: Finished scheduling [  0.00s]
+15:31:41.171768 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:31:41.215508 [info ]: Started building task graph
+15:31:41.215549 [info ]: Finished building task graph [  0.00s]
+15:31:41.215612 [info ]: Started rendering (1 nodes)
+15:31:41.215620 [info ]: Started model spotify.audio_features_summary
+15:31:41.215626 [debug]: Started rendering model spotify.audio_features_summary
+15:31:41.216128 [info ]: Started analyzing (1 nodes)
+15:31:41.216132 [debug]: Started analyzing model spotify.audio_features_summary
+15:31:41.216159 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+15:31:41.216169 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+15:31:41.216169 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+15:31:41.216172 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:31:41.216174 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+15:31:41.216198 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.audio_features_summary"}
+15:31:41.217277 [info ]: Cached model count updated: 4 models (accurate)
+15:31:58.110139 [info ]: Started loading project
+15:31:58.112005 [info ]: Started loading project
+15:31:58.112113 [info ]: Finished loading project [  0.00s]
+15:31:58.218084 [info ]: Started parsing
+15:31:58.225882 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:31:58.225936 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:31:58.225936 [info ]: Finished loading project [  0.11s]
+15:31:58.228990 [info ]: Finished parsing [  0.01s]
+15:31:58.229093 [info ]: Cached model count updated: 4 models (estimate)
+15:31:58.229100 [info ]: Cached model count updated: 4 models (accurate)
+15:31:58.229110 [info ]: Started scheduling
+15:31:58.229165 [info ]: Finished scheduling [  0.00s]
+15:31:58.229581 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:31:58.263757 [info ]: Started building task graph
+15:31:58.263804 [info ]: Finished building task graph [  0.00s]
+15:31:58.263868 [info ]: Started rendering (4 nodes)
+15:31:58.263876 [info ]: Started model spotify.stg_tracks
+15:31:58.263883 [debug]: Started rendering model spotify.stg_tracks
+15:31:58.264367 [info ]: Started analyzing (4 nodes)
+15:31:58.264373 [debug]: Started analyzing model spotify.stg_tracks
+15:31:58.264381 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:31:58.264390 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+15:31:58.264397 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:31:58.264403 [info ]: Started model spotify.top_artitst
+15:31:58.264408 [debug]: Started rendering model spotify.top_artitst
+15:31:58.264420 [info ]: Started model spotify.top_genres
+15:31:58.264424 [debug]: Started rendering model spotify.top_genres
+15:31:58.264428 [info ]: Started model spotify.audio_features_summary
+15:31:58.264431 [debug]: Started rendering model spotify.audio_features_summary
+15:31:58.264951 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+15:31:58.264954 [debug]: Started analyzing model spotify.top_genres
+15:31:58.264969 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+15:31:58.264975 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+15:31:58.264991 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+15:31:58.264995 [debug]: Started analyzing model spotify.audio_features_summary
+15:31:58.265000 [debug]: Finished rendering [  0.00s] model spotify.top_artitst [success]
+15:31:58.265002 [info ]: Finished rendering [  0.00s] (4 nodes, 0 skipped, 0 errors)
+15:31:58.265005 [debug]: Started analyzing model spotify.top_artitst
+15:31:58.265014 [info ]:  Succeeded [-------] model spotify.top_artitst (view)
+15:31:58.265020 [debug]: Finished analyzing [  0.00s] model spotify.top_artitst [success]
+15:31:58.265023 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+15:31:58.265027 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+15:31:58.265029 [info ]: Finished analyzing [  0.00s] (4 nodes, 0 skipped, 0 errors)
+15:31:58.266006 [info ]: Cached model count updated: 4 models (accurate)
+15:32:15.979048 [info ]: Started loading project
+15:32:15.982084 [info ]: Started loading project
+15:32:15.982342 [info ]: Finished loading project [  0.00s]
+15:32:16.097661 [info ]: Started parsing
+15:32:16.105534 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:32:16.105588 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:32:16.105588 [info ]: Finished loading project [  0.12s]
+15:32:16.109071 [info ]: Finished parsing [  0.01s]
+15:32:16.109189 [info ]: Cached model count updated: 4 models (estimate)
+15:32:16.109195 [info ]: Cached model count updated: 4 models (accurate)
+15:32:16.109206 [info ]: Started scheduling
+15:32:16.109234 [info ]: Finished scheduling [  0.00s]
+15:32:16.109547 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+15:32:16.144684 [info ]: Started building task graph
+15:32:16.144733 [info ]: Finished building task graph [  0.00s]
+15:32:16.144788 [info ]: Started rendering (4 nodes)
+15:32:16.144795 [info ]: Started model spotify.stg_tracks
+15:32:16.144801 [debug]: Started rendering model spotify.stg_tracks
+15:32:16.145270 [info ]: Started analyzing (4 nodes)
+15:32:16.145274 [debug]: Started analyzing model spotify.stg_tracks
+15:32:16.145290 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+15:32:16.145298 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+15:32:16.145305 [info ]: Started model spotify.top_artitst
+15:32:16.145308 [debug]: Started rendering model spotify.top_artitst
+15:32:16.145316 [info ]: Started model spotify.top_genres
+15:32:16.145318 [debug]: Started rendering model spotify.top_genres
+15:32:16.145324 [info ]: Started model spotify.audio_features_summary
+15:32:16.145327 [debug]: Started rendering model spotify.audio_features_summary
+15:32:16.145341 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+15:32:16.145849 [debug]: Started analyzing model spotify.audio_features_summary
+15:32:16.145852 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+15:32:16.145866 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+15:32:16.145873 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+15:32:16.145879 [debug]: Finished rendering [  0.00s] model spotify.top_artitst [success]
+15:32:16.145882 [debug]: Started analyzing model spotify.top_artitst
+15:32:16.145889 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+15:32:16.145891 [info ]: Finished rendering [  0.00s] (4 nodes, 0 skipped, 0 errors)
+15:32:16.145894 [debug]: Started analyzing model spotify.top_genres
+15:32:16.145904 [info ]:  Succeeded [-------] model spotify.top_artitst (view)
+15:32:16.145909 [debug]: Finished analyzing [  0.00s] model spotify.top_artitst [success]
+15:32:16.145914 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+15:32:16.145918 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+15:32:16.145920 [info ]: Finished analyzing [  0.00s] (4 nodes, 0 skipped, 0 errors)
+15:32:16.146726 [info ]: Cached model count updated: 4 models (accurate)
+15:32:20.379598 [info ]: Started loading project
+15:32:20.383343 [info ]: Started parsing
+15:32:20.392980 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:32:20.393079 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:32:20.393073 [info ]: Finished loading project [  0.01s]
+15:32:20.403262 [info ]: Finished parsing [  0.02s]
+15:32:20.403754 [info ]: Cached model count updated: 4 models (estimate)
+15:32:20.403760 [info ]: Cached model count updated: 4 models (accurate)
+15:32:20.403777 [info ]: Started scheduling
+15:32:20.403797 [info ]: Finished scheduling [  0.00s]
+15:32:20.403804 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+15:32:20.403808 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+15:32:20.445617 [info ]: Started building task graph
+15:32:20.445639 [info ]: Finished building task graph [  0.00s]
+15:32:20.452755 [info ]: Started loading project
+15:32:20.454261 [info ]: Started parsing
+15:32:20.459055 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+15:32:20.459104 [info ]: Finished loading project [  0.01s]
+15:32:20.459108 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+15:32:20.462077 [info ]: Finished parsing [  0.01s]
+15:32:20.462428 [info ]: Cached model count updated: 4 models (estimate)
+15:32:20.462432 [info ]: Cached model count updated: 4 models (accurate)
+15:32:20.462441 [info ]: Started scheduling
+15:32:20.462457 [info ]: Finished scheduling [  0.00s]
+15:32:20.462461 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+15:32:20.462463 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+15:32:20.496067 [info ]: Started building task graph
+15:32:20.496094 [info ]: Finished building task graph [  0.00s]
+15:32:20.496149 [debug]: Incremental compilation - 0 nodes selected: {}
+15:32:20.497003 [info ]: Cached model count updated: 4 models (accurate)
+16:26:59.107201 [info ]: Started loading project
+16:26:59.114184 [info ]: Started parsing
+16:26:59.126658 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:26:59.126792 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:26:59.126788 [info ]: Finished loading project [  0.02s]
+16:26:59.139362 [info ]: Finished parsing [  0.03s]
+16:26:59.141021 [info ]: Cached model count updated: 4 models (estimate)
+16:26:59.141033 [info ]: Cached model count updated: 4 models (accurate)
+16:26:59.141073 [info ]: Started scheduling
+16:26:59.141158 [info ]: Finished scheduling [  0.00s]
+16:26:59.142003 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:26:59.190089 [info ]: Started building task graph
+16:26:59.190166 [info ]: Finished building task graph [  0.00s]
+16:26:59.190256 [info ]: Started rendering (1 nodes)
+16:26:59.190272 [info ]: Started model spotify.top_genres
+16:26:59.190287 [debug]: Started rendering model spotify.top_genres
+16:26:59.191246 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+16:26:59.191257 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:26:59.191266 [info ]: Started analyzing (1 nodes)
+16:26:59.191275 [debug]: Started analyzing model spotify.top_genres
+16:26:59.191310 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+16:26:59.191321 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+16:26:59.191323 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:26:59.191364 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_genres"}
+16:26:59.192709 [info ]: Cached model count updated: 4 models (accurate)
+16:26:59.588254 [info ]: Started loading project
+16:26:59.598494 [info ]: Started parsing
+16:26:59.609744 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:26:59.609896 [info ]: Finished loading project [  0.02s]
+16:26:59.609919 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:26:59.612493 [info ]: Finished parsing [  0.01s]
+16:26:59.613290 [info ]: Cached model count updated: 4 models (estimate)
+16:26:59.613299 [info ]: Cached model count updated: 4 models (accurate)
+16:26:59.613335 [info ]: Started scheduling
+16:26:59.613428 [info ]: Finished scheduling [  0.00s]
+16:26:59.614048 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:26:59.670317 [info ]: Started building task graph
+16:26:59.670372 [info ]: Finished building task graph [  0.00s]
+16:26:59.670458 [info ]: Started rendering (1 nodes)
+16:26:59.670469 [info ]: Started model spotify.top_genres
+16:26:59.670476 [debug]: Started rendering model spotify.top_genres
+16:26:59.671291 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+16:26:59.671300 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:26:59.671312 [info ]: Started analyzing (1 nodes)
+16:26:59.671318 [debug]: Started analyzing model spotify.top_genres
+16:26:59.671343 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+16:26:59.671351 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+16:26:59.671353 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:26:59.671387 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_genres"}
+16:26:59.672767 [info ]: Cached model count updated: 4 models (accurate)
+16:27:16.666391 [info ]: Started loading project
+16:27:16.670290 [info ]: Started parsing
+16:27:16.679001 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:27:16.679093 [info ]: Finished loading project [  0.01s]
+16:27:16.679098 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:27:16.681297 [info ]: Finished parsing [  0.01s]
+16:27:16.681936 [info ]: Cached model count updated: 4 models (estimate)
+16:27:16.681945 [info ]: Cached model count updated: 4 models (accurate)
+16:27:16.681963 [info ]: Started scheduling
+16:27:16.682014 [info ]: Finished scheduling [  0.00s]
+16:27:16.682502 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:27:16.736301 [info ]: Started building task graph
+16:27:16.736340 [info ]: Finished building task graph [  0.00s]
+16:27:16.736390 [info ]: Started rendering (1 nodes)
+16:27:16.736398 [info ]: Started model spotify.audio_features_summary
+16:27:16.736404 [debug]: Started rendering model spotify.audio_features_summary
+16:27:16.736906 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+16:27:16.736914 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:27:16.736922 [info ]: Started analyzing (1 nodes)
+16:27:16.736926 [debug]: Started analyzing model spotify.audio_features_summary
+16:27:16.736989 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+16:27:16.737001 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+16:27:16.737005 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:27:16.737033 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.audio_features_summary"}
+16:27:16.738134 [info ]: Cached model count updated: 4 models (accurate)
+16:28:10.980208 [info ]: Started loading project
+16:28:10.984317 [info ]: Started parsing
+16:28:10.994760 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:28:10.994861 [info ]: Finished loading project [  0.01s]
+16:28:10.994881 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:28:10.997814 [info ]: Finished parsing [  0.01s]
+16:28:10.999072 [info ]: Cached model count updated: 4 models (estimate)
+16:28:10.999080 [info ]: Cached model count updated: 4 models (accurate)
+16:28:10.999122 [info ]: Started scheduling
+16:28:10.999214 [info ]: Finished scheduling [  0.00s]
+16:28:10.999729 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:28:11.048690 [info ]: Started building task graph
+16:28:11.048739 [info ]: Finished building task graph [  0.00s]
+16:28:11.048802 [info ]: Started rendering (1 nodes)
+16:28:11.048816 [info ]: Started model spotify.top_genres
+16:28:11.048827 [debug]: Started rendering model spotify.top_genres
+16:28:11.049497 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+16:28:11.049503 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:11.049510 [info ]: Started analyzing (1 nodes)
+16:28:11.049518 [debug]: Started analyzing model spotify.top_genres
+16:28:11.049542 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+16:28:11.049549 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+16:28:11.049551 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:11.049576 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_genres"}
+16:28:11.050701 [info ]: Cached model count updated: 4 models (accurate)
+16:28:19.218334 [info ]: Started loading project
+16:28:19.223123 [info ]: Started parsing
+16:28:19.234625 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:28:19.234705 [info ]: Finished loading project [  0.02s]
+16:28:19.234716 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:28:19.236725 [info ]: Finished parsing [  0.01s]
+16:28:19.237304 [info ]: Cached model count updated: 4 models (estimate)
+16:28:19.237313 [info ]: Cached model count updated: 4 models (accurate)
+16:28:19.237332 [info ]: Started scheduling
+16:28:19.237381 [info ]: Finished scheduling [  0.00s]
+16:28:19.237792 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:28:19.284538 [info ]: Started building task graph
+16:28:19.284574 [info ]: Finished building task graph [  0.00s]
+16:28:19.284619 [info ]: Started rendering (1 nodes)
+16:28:19.284626 [info ]: Started model spotify.audio_features_summary
+16:28:19.284633 [debug]: Started rendering model spotify.audio_features_summary
+16:28:19.285192 [info ]: Started analyzing (1 nodes)
+16:28:19.285193 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+16:28:19.285199 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:19.285204 [debug]: Started analyzing model spotify.audio_features_summary
+16:28:19.285241 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+16:28:19.285251 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+16:28:19.285253 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:19.285278 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.audio_features_summary"}
+16:28:19.286279 [info ]: Cached model count updated: 4 models (accurate)
+16:28:34.804352 [info ]: Started loading project
+16:28:34.807818 [info ]: Started parsing
+16:28:34.819443 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:28:34.819541 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:28:34.819537 [info ]: Finished loading project [  0.02s]
+16:28:34.821918 [info ]: Finished parsing [  0.01s]
+16:28:34.822677 [info ]: Cached model count updated: 4 models (estimate)
+16:28:34.822686 [info ]: Cached model count updated: 4 models (accurate)
+16:28:34.822714 [info ]: Started scheduling
+16:28:34.822796 [info ]: Finished scheduling [  0.00s]
+16:28:34.823356 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:28:34.874815 [info ]: Started building task graph
+16:28:34.874852 [info ]: Finished building task graph [  0.00s]
+16:28:34.874896 [info ]: Started rendering (1 nodes)
+16:28:34.874904 [info ]: Started model spotify.top_artitst
+16:28:34.874908 [debug]: Started rendering model spotify.top_artitst
+16:28:34.875373 [debug]: Finished rendering [  0.00s] model spotify.top_artitst [success]
+16:28:34.875380 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:34.875386 [info ]: Started analyzing (1 nodes)
+16:28:34.875390 [debug]: Started analyzing model spotify.top_artitst
+16:28:34.875413 [info ]:  Succeeded [-------] model spotify.top_artitst (view)
+16:28:34.875425 [debug]: Finished analyzing [  0.00s] model spotify.top_artitst [success]
+16:28:34.875428 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:28:34.875454 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_artitst"}
+16:28:34.876591 [info ]: Cached model count updated: 4 models (accurate)
+16:29:16.175993 [info ]: Started loading project
+16:29:16.177988 [info ]: Started loading project
+16:29:16.178130 [info ]: Finished loading project [  0.00s]
+16:29:16.303483 [info ]: Started parsing
+16:29:16.313891 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:29:16.313961 [info ]: Finished loading project [  0.14s]
+16:29:16.313966 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:29:16.324787 [info ]: Finished parsing [  0.02s]
+16:29:16.324906 [info ]: Cached model count updated: 4 models (estimate)
+16:29:16.324910 [info ]: Cached model count updated: 4 models (accurate)
+16:29:16.324923 [info ]: Started scheduling
+16:29:16.324953 [info ]: Finished scheduling [  0.00s]
+16:29:16.325318 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:29:16.365439 [info ]: Started building task graph
+16:29:16.365494 [info ]: Finished building task graph [  0.00s]
+16:29:16.365955 [info ]: Started rendering (4 nodes)
+16:29:16.365965 [info ]: Started model spotify.stg_tracks
+16:29:16.365971 [debug]: Started rendering model spotify.stg_tracks
+16:29:16.366617 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+16:29:16.366631 [info ]: Started analyzing (4 nodes)
+16:29:16.366637 [debug]: Started analyzing model spotify.stg_tracks
+16:29:16.366659 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+16:29:16.366666 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+16:29:16.366671 [info ]: Started model spotify.top_artists
+16:29:16.366674 [debug]: Started rendering model spotify.top_artists
+16:29:16.366682 [info ]: Started model spotify.audio_features_summary
+16:29:16.366685 [debug]: Started rendering model spotify.audio_features_summary
+16:29:16.366710 [info ]: Started model spotify.top_genres
+16:29:16.366736 [debug]: Started rendering model spotify.top_genres
+16:29:16.367466 [debug]: Started analyzing model spotify.audio_features_summary
+16:29:16.367469 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+16:29:16.367478 [debug]: Finished rendering [  0.00s] model spotify.top_artists [success]
+16:29:16.367491 [debug]: Started analyzing model spotify.top_artists
+16:29:16.367509 [info ]:  Succeeded [-------] model spotify.top_artists (view)
+16:29:16.367515 [debug]: Finished analyzing [  0.00s] model spotify.top_artists [success]
+16:29:16.368186 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+16:29:16.368192 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+16:29:16.368198 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+16:29:16.368200 [info ]: Finished rendering [  0.00s] (4 nodes, 0 skipped, 0 errors)
+16:29:16.368204 [debug]: Started analyzing model spotify.top_genres
+16:29:16.368218 [info ]:  Succeeded [  0.00s] model spotify.top_genres (view)
+16:29:16.368224 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+16:29:16.368226 [info ]: Finished analyzing [  0.00s] (4 nodes, 0 skipped, 0 errors)
+16:29:16.369260 [info ]: Cached model count updated: 4 models (accurate)
+16:29:17.362643 [info ]: Started loading project
+16:29:17.367846 [info ]: Started parsing
+16:29:17.381010 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:29:17.381126 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:29:17.381125 [info ]: Finished loading project [  0.02s]
+16:29:17.383732 [info ]: Finished parsing [  0.02s]
+16:29:17.384628 [info ]: Cached model count updated: 4 models (estimate)
+16:29:17.384649 [info ]: Cached model count updated: 4 models (accurate)
+16:29:17.384684 [info ]: Started scheduling
+16:29:17.384780 [info ]: Finished scheduling [  0.00s]
+16:29:17.385355 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:29:17.431975 [info ]: Started building task graph
+16:29:17.432011 [info ]: Finished building task graph [  0.00s]
+16:29:17.432056 [info ]: Started rendering (1 nodes)
+16:29:17.432063 [info ]: Started model spotify.top_artists
+16:29:17.432069 [debug]: Started rendering model spotify.top_artists
+16:29:17.432485 [debug]: Finished rendering [  0.00s] model spotify.top_artists [success]
+16:29:17.432491 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:29:17.432497 [info ]: Started analyzing (1 nodes)
+16:29:17.432500 [debug]: Started analyzing model spotify.top_artists
+16:29:17.432516 [info ]:  Succeeded [-------] model spotify.top_artists (view)
+16:29:17.432524 [debug]: Finished analyzing [  0.00s] model spotify.top_artists [success]
+16:29:17.432526 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+16:29:17.432568 [debug]: Incremental compilation - 1 nodes selected: {"model.spotify_dbt.top_artists"}
+16:29:17.433657 [info ]: Cached model count updated: 4 models (accurate)
+16:36:54.955624 [info ]: Started loading project
+16:36:54.963154 [info ]: Started parsing
+16:36:54.974788 [error]: dbt1013: Invalid model definition `spotify_dbt.marts.materialized`: invalid type: string "table", expected struct ProjectModelConfig at line 15 column 21
+  --> dbt_project.yml:15:21
+16:36:54.974881 [error]: dbt1013: Invalid model definition `spotify_dbt.staging.materialized`: invalid type: string "view", expected struct ProjectModelConfig at line 13 column 21
+  --> dbt_project.yml:13:21
+16:36:54.974926 [info ]: Finished loading project [  0.02s]
+16:36:54.980266 [info ]: Finished parsing [  0.02s]
+16:36:54.980854 [info ]: Cached model count updated: 4 models (estimate)
+16:36:54.980860 [info ]: Cached model count updated: 4 models (accurate)
+16:36:54.980909 [info ]: Started scheduling
+16:36:54.980982 [info ]: Finished scheduling [  0.00s]
+16:36:54.981441 [warn ]: dbt1050: No metadata adapter found for adapter type postgres
+16:36:55.026097 [info ]: Started building task graph
+16:36:55.026160 [info ]: Finished building task graph [  0.00s]
+16:36:55.026227 [info ]: Started rendering (4 nodes)
+16:36:55.026234 [info ]: Started model spotify.stg_tracks
+16:36:55.026243 [debug]: Started rendering model spotify.stg_tracks
+16:36:55.026632 [debug]: Finished rendering [  0.00s] model spotify.stg_tracks [success]
+16:36:55.026640 [info ]: Started analyzing (4 nodes)
+16:36:55.026648 [debug]: Started analyzing model spotify.stg_tracks
+16:36:55.026668 [info ]:  Succeeded [-------] model spotify.stg_tracks (view)
+16:36:55.026675 [debug]: Finished analyzing [  0.00s] model spotify.stg_tracks [success]
+16:36:55.026681 [info ]: Started model spotify.top_genres
+16:36:55.026683 [debug]: Started rendering model spotify.top_genres
+16:36:55.026689 [info ]: Started model spotify.top_artists
+16:36:55.026692 [debug]: Started rendering model spotify.top_artists
+16:36:55.026695 [info ]: Started model spotify.audio_features_summary
+16:36:55.026734 [debug]: Started rendering model spotify.audio_features_summary
+16:36:55.027318 [debug]: Started analyzing model spotify.top_genres
+16:36:55.027328 [debug]: Finished rendering [  0.00s] model spotify.top_artists [success]
+16:36:55.027332 [debug]: Started analyzing model spotify.top_artists
+16:36:55.027339 [debug]: Finished rendering [  0.00s] model spotify.audio_features_summary [success]
+16:36:55.027343 [debug]: Started analyzing model spotify.audio_features_summary
+16:36:55.027332 [debug]: Finished rendering [  0.00s] model spotify.top_genres [success]
+16:36:55.027349 [info ]: Finished rendering [  0.00s] (4 nodes, 0 skipped, 0 errors)
+16:36:55.027354 [info ]:  Succeeded [-------] model spotify.audio_features_summary (view)
+16:36:55.027362 [debug]: Finished analyzing [  0.00s] model spotify.audio_features_summary [success]
+16:36:55.027369 [info ]:  Succeeded [-------] model spotify.top_artists (view)
+16:36:55.027373 [debug]: Finished analyzing [  0.00s] model spotify.top_artists [success]
+16:36:55.027377 [info ]:  Succeeded [-------] model spotify.top_genres (view)
+16:36:55.027380 [debug]: Finished analyzing [  0.00s] model spotify.top_genres [success]
+16:36:55.027382 [info ]: Finished analyzing [  0.00s] (4 nodes, 0 skipped, 0 errors)
+16:36:55.027412 [debug]: Incremental compilation - 4 nodes selected: {"model.spotify_dbt.audio_features_summary", "model.spotify_dbt.stg_tracks", "model.spotify_dbt.top_artists", "model.spotify_dbt.top_genres"}
+16:36:55.028588 [info ]: Cached model count updated: 4 models (accurate)

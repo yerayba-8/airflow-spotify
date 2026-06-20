@@ -1,0 +1,10 @@
+SELECT
+    artists,
+    COUNT(*)                              AS total_canciones,
+    ROUND(AVG(popularity)::numeric, 1)    AS popularidad_media,
+    ROUND(MAX(popularity)::numeric, 1)    AS popularidad_maxima
+FROM {{ ref('stg_tracks') }}
+GROUP BY artists
+HAVING COUNT(*) >= 3
+ORDER BY popularidad_media DESC
+LIMIT 20

@@ -1,0 +1,28 @@
+[
+  {
+    "macro_span": {
+      "start": {
+        "line": 6,
+        "col": 6,
+        "index": 215
+      },
+      "stop": {
+        "line": 6,
+        "col": 29,
+        "index": 238
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 6,
+        "col": 6,
+        "index": 215
+      },
+      "stop": {
+        "line": 6,
+        "col": 38,
+        "index": 247
+      }
+    }
+  }
+]

@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_tracks
+    description: "Tracks limpios de Spotify"
+    columns:
+      - name: track_id
+        tests:
+          - not_null
+          - unique
+      - name: popularity
+        tests:
+          - not_null
+      - name: track_genre
+        tests:
+          - not_null
